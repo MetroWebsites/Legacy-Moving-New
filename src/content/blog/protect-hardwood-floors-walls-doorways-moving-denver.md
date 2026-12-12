@@ -1,6 +1,6 @@
 ---
 title: "How Do You Protect Hardwood Floors, Walls, and Doorways During a Move in Denver Colorado Homes"
-excerpt: "A practical guide to protecting hardwood floors, walls, doorways, and staircases during a Denver move, including the materials that actually work, what repairs cost, and how to handle rental walkthroughs."
+excerpt: "A practical guide to protecting hardwood floors, walls, doorways, and staircases during a Denver move, including the materials that work, what repairs cost, and how to handle rental walkthroughs."
 author: "Legacy Moving Denver"
 publishDate: "2026-11-10"
 category: "Moving Tips"
@@ -17,13 +17,13 @@ Ask anyone who has moved a three-bedroom house in Denver what got damaged, and t
 
 This is the part of moving that nobody budgets for, and it's the part that costs the most in the long run. You can replace a scratched nightstand for $60. Refinishing 600 square feet of original 1920s oak in a Park Hill bungalow runs into the thousands, and it takes your new house out of commission for days right when you're trying to live in it.
 
-I've spent years moving furniture in and out of houses across the metro, and the pattern is always the same. The people who protect the house spend $80 on materials and an hour of prep. The people who don't spend $2,400 on floor repair and a lot of goodwill with their landlord. This guide is the difference between those two outcomes.
+I've spent years moving furniture in and out of houses across the metro, and the pattern is always the same. The people who protect the house spend $80 on materials and an hour of prep. The people who don't spend $2,400 on floor repair and a lot of goodwill with their landlord. The gap between those two outcomes is about an hour of prep.
 
 ## Why Denver Homes Are Harder on Floors and Walls Than Most
 
 Denver has an unusual mix of housing stock. Within a twenty-minute drive you can move out of a 1890s Capitol Hill Victorian with a 30-inch hallway, into a 1950s ranch in Lakewood with oak strip flooring that has never been refinished, and then into a brand-new build in Aurora with wide plank engineered hardwood that scratches if you look at it wrong. Each one fails differently.
 
-The climate matters too. Denver's average humidity sits far below what wood floors were milled for. In winter, indoor humidity can drop into the teens, and oak, maple, and hickory all shrink and cup when that happens. A floor that's tight and quiet in July develops small gaps by January. Those gaps catch grit, and grit under a furniture leg is basically sandpaper. North-facing rooms and floors near forced-air registers dry out fastest.
+The climate matters too. Denver's average humidity sits far below what wood floors were milled for. In winter, indoor humidity can drop into the teens, and oak, maple, and hickory all shrink and cup when that happens. A floor that's tight and quiet in July develops small gaps by January. Those gaps catch grit, and grit under a furniture leg is sandpaper. North-facing rooms and floors near forced-air registers dry out fastest.
 
 Then there's the seasonal mess. Between November and March, every entryway in the metro collects a layer of magnesium chloride and sand from the roads. That stuff is abrasive and it's mildly corrosive. If it gets tracked across a finished floor during a move, you'll see dull traffic patterns that no amount of mopping fixes. If it sits on a threshold or a metal door saddle, it starts pitting the finish.
 
@@ -35,7 +35,7 @@ The most useful hour you'll spend on this move happens with a tape measure and a
 
 Walk the exact route a box will travel from each room to the front door, then the reverse route at the new place. Write down the narrowest measurement at every doorway, the width of every hallway, the height of every stairwell ceiling, and the depth of every landing. Photograph the corners you're worried about. If you're renting, these photos are also your record of pre-existing damage, and that's worth more than you think at deposit time.
 
-While you're walking, look for the things that will actually cause damage:
+While you're walking, look for the things that cause damage:
 
 - Door hinges and strike plates that stick out an eighth of an inch past the frame
 - Metal thresholds and floor registers in the path
@@ -47,7 +47,7 @@ While you're walking, look for the things that will actually cause damage:
 
 Mark the trouble spots with a small piece of painter's tape at eye level. Movers appreciate it, and so will you at 7 a.m.
 
-## Floor Protection That Actually Works
+## Floor Protection That Works
 
 There are three tiers of floor protection, and most people only use the cheapest one, which is why most people end up with scratches.
 
@@ -73,7 +73,7 @@ Walls take damage in three ways: impact, abrasion, and tape. Impact is the obvio
 
 Hang moving blankets. Real moving blankets, the quilted padded kind, not cheap fleece throws. Drape them over wall sections in stairwells, along both sides of the main hallway, and around the corner of any turn tighter than 90 degrees. You can hang them from a tension rod, tape the top edge with painter's tape, or just have someone hold them at the pinch point while the piece goes by. If you don't own blankets, borrow them or buy four; they'll also get used for furniture wrapping.
 
-Cardboard works for walls too, and it's basically free. Cut down a couple of large boxes into flat sheets and tape them over the corners you're most worried about, especially at the top and bottom of stairwells where the piece rotates.
+Cardboard works for walls too, and it's free. Cut down a couple of large boxes into flat sheets and tape them over the corners you're most worried about, especially at the top and bottom of stairwells where the piece rotates.
 
 For door frames and casings, use corner guards or folded cardboard on the strike side, which is the side the furniture is being pushed toward. Wrap them on with painter's tape and check them every couple of hours; they migrate.
 
@@ -117,7 +117,7 @@ Half of floor and wall damage comes from the house, and half comes from how the 
 - Remove glass shelves and mirrors and box them separately.
 - Empty the furniture before it moves. A dresser full of clothes weighs twice as much and is twice as likely to twist in a doorway.
 
-If you're moving appliances, add one more step: lay hardboard in front of the appliance, strap the doors shut, and use an appliance dolly with a stair belt for anything going down steps. A refrigerator corner hitting a door casing is the single most expensive accident in a typical residential move.
+If you're moving appliances, add one more step: lay hardboard in front of the appliance, strap the doors shut, and use an appliance dolly with a stair belt for anything going down steps. A refrigerator corner hitting a door casing is the most expensive accident in a typical residential move, dollar for dollar.
 
 ## Winter Moves Add a Whole Extra Layer
 
@@ -125,7 +125,7 @@ If you're moving between November and March in Denver, plan for salt and mud. Pu
 
 Keep a bucket and a couple of old towels handy for wiping down furniture legs before they come inside. And if the forecast has snow or freezing temps, black ice and salt are only part of the problem, so plan for how cold affects your belongings too, since low temperatures make some finishes and plastics brittle.
 
-## What Repairs Actually Cost
+## What Repairs Cost
 
 It helps to know what you're protecting against.
 
