@@ -9,7 +9,7 @@ image: "/assets/126337617_154157996452584_844851693620864851_n_nw_c74631bc.jpg"
 
 ## TL;DR
 
-Everything that gets loaded on the truck is going to be buried until tomorrow, so anything you need in the first 24 hours has to travel separately. Build three boxes, not one. The first is a first-night box with bedding for every bed, towels, shower curtain and rings, toilet paper, soap, phone chargers, medications, pajamas, and a change of clothes for each person. The second is a kitchen-survival box with paper plates, disposable cups and utensils, paper towels, trash bags, a roll of foil, coffee or tea, shelf-stable breakfast food, and a real knife and can opener. The third is a tool and repair box with a cordless drill, screwdriver set, box cutter, tape, picture hangers, light bulbs, batteries, and a tape measure. Keep your documents, medications, jewelry, laptops, external drives, and anything irreplaceable in your own car, never on the truck. If you're moving to altitude, expect the first two weeks of headaches and dry skin, so pack a humidifier, lip balm, saline spray, and a refillable water bottle where you can reach them. For long-distance moves, add a small duffel with three days of clothes and a bag for pets with food, bowls, leash, and vaccination records. Label these boxes in a bright color and tell the crew lead, in person, that they stay with you. It's the single most common piece of advice professional movers give, and the single most common thing people forget.
+Everything that gets loaded on the truck is going to be buried until tomorrow, so anything you need in the first 24 hours has to travel separately. Build three boxes, not one. The first is a first-night box with bedding for every bed, towels, shower curtain and rings, toilet paper, soap, phone chargers, medications, pajamas, and a change of clothes for each person. The second is a kitchen-survival box with paper plates, disposable cups and utensils, paper towels, trash bags, a roll of foil, coffee or tea, shelf-stable breakfast food, and a real knife and can opener. The third is a tool and repair box with a cordless drill, screwdriver set, box cutter, tape, picture hangers, light bulbs, batteries, and a tape measure. Keep your documents, medications, jewelry, laptops, external drives, and anything irreplaceable in your own car, never on the truck. If you're moving to altitude, expect the first two weeks of headaches and dry skin, so pack a humidifier, lip balm, saline spray, and a refillable water bottle where you can reach them. For long-distance moves, add a small duffel with three days of clothes and a bag for pets with food, bowls, leash, and vaccination records. Label these boxes in a bright color and tell the crew lead, in person, that they stay with you. It's the advice professional movers repeat most often, and the thing people forget most often.
 
 ---
 
@@ -21,7 +21,7 @@ The fix is not better organization. It's a completely separate category of packi
 
 ## The Rule That Makes Everything Else Easier
 
-Here's the principle, and it's worth internalizing before you pack a single box: anything loaded on the truck is unavailable for the next 12 to 36 hours. If your move is local, "unavailable" means until the crew finishes unloading. If you're heading out of state, it can mean three to seven days, especially with a shared long-distance load where your items ride with someone else's shipment.
+The principle is this, and it applies before you pack a single box: anything loaded on the truck is unavailable for the next 12 to 36 hours. If your move is local, "unavailable" means until the crew finishes unloading. If you're heading out of state, it can mean three to seven days, especially with a shared long-distance load where your items ride with someone else's shipment.
 
 So the question isn't "what do I need on moving day." It's "what do I need between the moment the truck pulls away and the moment I find the box that has it." For most households, that's a bigger list than they expect.
 
@@ -31,7 +31,7 @@ Think about the twelve hours before bed: you need to eat, wash, change clothes, 
 
 This is the one that saves the evening. Pack it last, load it last, and keep it in your car or in the cab of the truck.
 
-What actually belongs in it:
+What belongs in it:
 
 - **Bedding for every bed.** Sheets, pillows, pillowcases, one blanket per person. Not the good duvet, just something warm.
 - **Towels.** Two per person, plus hand towels and washcloths.
@@ -119,7 +119,7 @@ This is the other half of the equation. Some things shouldn't be packed separate
 
 If you're using a long-distance carrier, ask up front about their declared-value coverage and what isn't covered. High-value items usually need to be listed separately, and some companies won't insure them at all. That conversation happens before the truck arrives, not after.
 
-## Documents You'll Actually Need in the First Week
+## Documents You'll Need in the First Week
 
 Beyond the obvious identification, a specific set of paperwork makes the first week in a new Denver home much easier. Put these in one folder:
 
@@ -139,7 +139,7 @@ There's a set of items that only matters if you're relocating to the metro from 
 
 Denver sits at 5,280 feet. The air is thin and dry. For the first week or two, most people get headaches, wake up with a dry throat, and find that their skin and lips crack. Pack these where you can reach them on night one:
 
-- A humidifier, or plan to buy one on arrival. This is the single most useful purchase for a new Denver household in winter.
+- A humidifier, or plan to buy one on arrival. If you buy one thing for a new Denver household in winter, make it this.
 - Saline nasal spray and lip balm
 - Eye drops
 - A refillable water bottle per person, and actually drink from it
@@ -176,7 +176,7 @@ Add to the list:
 - Paper plates and utensils for the hotel nights
 - A laundry bag, because you will need one
 
-Ask your carrier what the delivery window actually looks like. Shared loads often have a multi-day spread, and "we'll call you 24 hours ahead" can mean a Tuesday delivery when you expected Saturday. If you need clothes and bedding on a specific day, keep them with you.
+Ask your carrier what the delivery window looks like. Shared loads often have a multi-day spread, and "we'll call you 24 hours ahead" can mean a Tuesday delivery when you expected Saturday. If you need clothes and bedding on a specific day, keep them with you.
 
 If your employer is paying for the move, they'll often cover a shuttle or temporary housing. If you're paying for it, a few nights of AirBnB between homes is usually cheaper than a hotel plus a rush delivery fee.
 
@@ -196,7 +196,7 @@ Once the first night is handled, the next 48 hours have their own needs, and it'
 
 - Shower curtain, bath mat, and a caddy for toiletries
 - Laundry detergent, dryer sheets, and a hamper
-- Basic pantry: salt, pepper, oil, a spice or two, and the coffee you actually like
+- Basic pantry: salt, pepper, oil, a spice or two, and coffee you like
 - A set of dishes and silverware if you don't want to eat off paper for a week
 - Trash cans and liners for the kitchen and bathroom
 - Extension cords and a power strip for the TV and desk area
